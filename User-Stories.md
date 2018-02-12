@@ -17,7 +17,7 @@
 9. As a user, I want to be able to enter my login credentials, so that I can access my account.
    * See Acceptance Criteria for Story 9.
 10. As a user, I want to be able to create a new account, so that I can begin budgeting.
-   * See Acceptance Criteria for Story 10.
+    * See Acceptance Criteria for Story 10.
 11. As a user, I want to be able to enter my login credentials, so that I can access my account.
    * See Acceptance Criteria for Story 11.
 12. As a user, I want to be able to create a new account, so that I can begin budgeting.
