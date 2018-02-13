@@ -4,7 +4,7 @@
 2. As a user, I want to be able to create a new account, so that I can begin budgeting.
    * See Acceptance Criteria for Story 2.
 
-3. As a user, I want to be able to enter my login credentials, so that I can access my account.
+3. As a user, I want to see my budget categories for the month, so that I can keep track of my funds.
    * See Acceptance Criteria for Story 3.
 
 4. As a user, I want to be able to create a new account, so that I can begin budgeting.
