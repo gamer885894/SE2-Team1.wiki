@@ -78,5 +78,9 @@
 
 ## Story 10 Criteria
 ### Acceptance Criteria:
-1. User can us e budget money offline.
+1. User can budget money offline.
 ### Acceptance Tests
+* Criteria 1
+    * Given that I want to budget offline, when I am logged in, then I can access the data.
+    * Given that I want to budget offline, when I am not logged in, then I cannot access the data. 
+    * Given that I want to budget offline, when there is no existing data, then it will prompt me to add data.
