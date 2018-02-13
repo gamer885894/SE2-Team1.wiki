@@ -84,3 +84,50 @@
     * Given that I want to budget offline, when I am logged in, then I can access the data.
     * Given that I want to budget offline, when I am not logged in, then I cannot access the data. 
     * Given that I want to budget offline, when there is no existing data, then it will prompt me to add data.
+
+## Story 11 Criteria
+### Acceptance Criteria:
+1. User can sync their account across multiple devices so they can budget their money
+### Acceptance Tests
+* Criteria 1
+    * Given that I am logged in, when I want to sync my account, then I can sync my account across multiple devices.
+    * Given that I am not logged in, when I want to sync my account, then I cannot sync my account.
+
+## Story 12 Criteria
+### Acceptance Criteria:
+1. User can delete any inflow item
+### Acceptance Tests
+* Criteria 1
+    * Given I am logged in, when I delete an inflow item, then it is removed from the current balance.
+    * Given I that I am not logged in, when I want to delete an inflow, then I cannot delete that outflow
+
+## Story 13 Criteria
+### Acceptance Criteria:
+1. User can edit any inflow item
+### Acceptance Tests
+* Criteria 1
+    * Given that I am editing an inflow item, when I give/change the amount and it is greater than $0 and has a valid name, then the edit is applied.
+    * Given that I am editing an inflow item, when I give/change the amount so that it not greater than $0 or the name is invalid, then the change are not applied.
+
+## Story 14 Criteria
+### Acceptance Criteria:
+1. User can delete an outflow
+### Acceptance Tests
+* Criteria 1
+    * Given I am logged in, when I want to delete an outflow, then I can delete it from my account
+    * Given I that I am not logged in, when I want to delete an outflow, then I cannot delete that outflow
+
+## Story 15 Criteria
+### Acceptance Criteria:
+1. If outflow for an item is increased current balance and budget is updated accordingly
+2. If outflow for an item is decreased current balance and budget is updated accordingly
+
+### Acceptance Tests
+* Criteria 1
+    * Given that I am editing an outflow, when I increase outflow for item, then balance and budget is decreased
+    * Given that I am editing an outflow, when I give an invalid number, then no changes are applied 
+* Criteria 2
+    * Given that I am editing an outflow, when I decrease outflow for an item, then balance and budget is increased
+    * Given that I am editing an outflow, when I give an invalid number, then no changes are applied
+
+
