@@ -130,4 +130,23 @@
     * Given that I am editing an outflow, when I decrease outflow for an item, then balance and budget is increased
     * Given that I am editing an outflow, when I give an invalid number, then no changes are applied
 
+## Story 16 Criteria
+### Acceptance Criteria: 
+1. Valid name given.
 
+### Acceptance Tests
+* Criteria 1
+    * Given I am editing a category, when I give it a valid name that is not already used, the category’s name is changed.
+    * Given I am editing a category, when I give it a invalid name or one that is already used, the category’s name is not changed.
+
+## Story 17 Criteria
+### Acceptance Criteria:
+1. Select a category to delete
+
+### Acceptance Tests
+* Criteria 1
+    * Given I am viewing the categories, when I select to delete one of the categories, the selected category is deleted and the leftover funds is added to the unallocated.
+
+## Story 18 Criteria
+### Acceptance Criteria:
+TODO THIS IS STORY 19
