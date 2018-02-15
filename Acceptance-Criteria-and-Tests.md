@@ -149,4 +149,9 @@
 
 ## Story 18 Criteria
 ### Acceptance Criteria:
-TODO THIS IS STORY 19
+1. Schedule a valid inflow/outflow
+
+### Acceptance Tests
+* Criteria 1
+    * Given I am scheduling a recurring inflow/outflow, when I give a valid inflow/outflow, a day of the week and the time it occurs, the event is scheduled.
+    * Given I am scheduling a recurring inflow/outflow, when I give an invalid inflow/outflow, a day of the week and the time it occurs, the event is scheduled.
