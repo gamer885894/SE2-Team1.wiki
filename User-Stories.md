@@ -43,14 +43,11 @@
 15. As a user, I want to edit any outflow item, so that it can accurately affect my current balance and budgets.
     * See Acceptance Criteria for Story 15.
 
-16. As a user, I want to be notified when a category's amount or categories' amounts left goes negative, so that I can keep track of the categories I have set.
+16. As a user, I want to change a category’s name, so that I can represent the category correctly.
     * See Acceptance Criteria for Story 16.
 
-17. As a user, I want to change a category’s name, so that I can represent the category correctly.
+17. As a user, I want to delete a category, so that I can refine what should be allocated to.
     * See Acceptance Criteria for Story 17.
 
-18. As a user, I want to delete a category, so that I can refine what should be allocated to.
+18. As a user, I want to create a recurring inflow/outflow, so that I can have scheduled inflows/outflows.
     * See Acceptance Criteria for Story 18.
-
-19. As a user, I want to create a recurring inflow/outflow, so that I can have scheduled inflows/outflows.
-    * See Acceptance Criteria for Story 19.
