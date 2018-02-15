@@ -1,6 +1,6 @@
 # Content
 
-* [Log in](https://github.com/gamer885894/SE2-Team1/wiki/Use-Cases/_edit#log-in)
+* [Log in](https://github.com/gamer885894/SE2-Team1/wiki/Use-Cases/#log-in)
 
 
 # Flows
