@@ -7,6 +7,10 @@
 
 ## Log in
 
+### Preconditions
+* User is in the app.
+* User is not logged in.
+
 ### Basic Flow
 1. Puts in credentials
 2. Clicks login button
