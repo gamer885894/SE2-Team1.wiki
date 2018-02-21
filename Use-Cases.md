@@ -126,3 +126,74 @@
 
 ### Alternative Flow
 **2A1** The user does not put in the required information
+1. A prompt will say that so,e required information is missing
+2. The user will put in the required information that was missing
+3. Then it will allow the user to create the category
+
+## Rename Category
+
+### Preconditions 
+* User is logged in
+* User is in the Overview view
+
+### Basic Flow
+1. User clicks drop down tab on category
+2. The user selects edit
+3. The user inputs a name
+4. The user clicks update 
+5. The category is updated with that name
+
+### Alternative Flow
+**3A1** The user inputs a name that is already used
+1. A prompt starting that the name is already used is shown
+2. The edit view is shown
+3. Restart at 3 of basic flow
+
+**3A2** The user cancels the edit
+1. There are no updates made
+2. The Overview view is shown
+
+## Make Inflow
+
+### Preconditions
+* The user is logged in
+* User is in the Overview view
+
+### Basic Flow
+1. User clicks the inflow button
+2. The user inputs the required information
+3. The user clicks button to create inflow
+
+### Alternative Flow
+**2A1** The user does not input all of the required information
+1. A prompt stating that some required information is missing
+2. The edit view is shown
+3. The user can now click the create flow button
+
+**3A1** The user clicks the cancel button
+1. The user gets to end of the edit view
+2. The user clicks the cancel button
+3. The user is brought back to the Overview view
+
+## Make Outflow
+
+### Preconditions 
+* The user is logged in
+* user is in the Overview view
+
+### Basic Flow
+1. User clicks the outflow button
+2. The user inputs the required information
+3. The user clicks button to create outflow
+
+### Alternative Flow
+**2A1** The user does not input all of the required information
+1. A prompt stating that some required information is missing 
+2. The edit view is shown
+3. The user can now click the create flow button
+
+**3A1** The user clicks the cancel button
+1. The user gets to end of the edit view 
+2. The user clicks the cancel button
+3. The user is brought back to the Overview view
+
