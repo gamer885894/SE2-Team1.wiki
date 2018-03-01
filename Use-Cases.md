@@ -39,7 +39,7 @@
 1. User tries to get to the login page 
 2. The user is prompted to connect to the internet
 
-**1A1** There is no data to be loaded
+**1A1.** There is no data to be loaded
 1. The user cannot load the data
 2. The user is prompted to add data
 
@@ -54,11 +54,11 @@
 1. The user logs in
 
 ### Alternative Flow
-**1A1** The user is not connected to the internet
+**1A1.** The user is not connected to the internet
 1. The user tries to get to the login page
 2. The user is prompted to connect to the internet
 
-**1A1** There is no data to sync
+**1A1.** There is no data to sync
 1. The user cannot sync the data
 2. The user is prompted to add data
 
@@ -110,7 +110,7 @@
 5. The category is deleted
 
 ### Alternative Flows 
-**3A1** The User clicks the delete button
+**3A1.** The User clicks the delete button
 1. The user clicks the cancel button to cancel deleting the category
 
 ## Create Category
@@ -125,7 +125,7 @@
 3. The user will click the create button for the category
 
 ### Alternative Flow
-**2A1** The user does not put in the required information
+**2A1.** The user does not put in the required information
 1. A prompt will say that so,e required information is missing
 2. The user will put in the required information that was missing
 3. Then it will allow the user to create the category
@@ -144,12 +144,12 @@
 5. The category is updated with that name
 
 ### Alternative Flow
-**3A1** The user inputs a name that is already used
+**3A1.** The user inputs a name that is already used
 1. A prompt starting that the name is already used is shown
 2. The edit view is shown
 3. Restart at 3 of basic flow
 
-**3A2** The user cancels the edit
+**3A2.** The user cancels the edit
 1. There are no updates made
 2. The Overview view is shown
 
@@ -165,12 +165,12 @@
 3. The user clicks button to create inflow
 
 ### Alternative Flow
-**2A1** The user does not input all of the required information
+**2A1.** The user does not input all of the required information
 1. A prompt stating that some required information is missing
 2. The edit view is shown
 3. The user can now click the create flow button
 
-**3A1** The user clicks the cancel button
+**3A1.** The user clicks the cancel button
 1. The user gets to end of the edit view
 2. The user clicks the cancel button
 3. The user is brought back to the Overview view
@@ -187,12 +187,12 @@
 3. The user clicks button to create outflow
 
 ### Alternative Flow
-**2A1** The user does not input all of the required information
+**2A1.** The user does not input all of the required information
 1. A prompt stating that some required information is missing 
 2. The edit view is shown
 3. The user can now click the create flow button
 
-**3A1** The user clicks the cancel button
+**3A1.** The user clicks the cancel button
 1. The user gets to end of the edit view 
 2. The user clicks the cancel button
 3. The user is brought back to the Overview view
