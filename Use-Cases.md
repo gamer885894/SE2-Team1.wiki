@@ -5,7 +5,7 @@
 
 # Flows
 
-##Locally Loading Data
+## Locally Loading Data
 
 ### Preconditions
 *User is on a device that can connect to the internet.
@@ -24,7 +24,7 @@
 1. The user cannot load the data
 2. The user is prompted to add data
 
-##Cloud Based Loading Data
+## Cloud Based Loading Data
 
 ### Preconditions
 * The user is connected to the internet
@@ -43,7 +43,7 @@
 1. The user cannot load the data
 2. The user is prompted to add data
 
-##Syncing Data
+## Syncing Data
 
 ### Preconditions 
 * The user is connected to the internet
@@ -113,7 +113,7 @@
 **3A1** The User clicks the delete button
 1. The user clicks the cancel button to cancel deleting the category
 
-##Create Category
+## Create Category
 
 ### Preconditions 
 * User is logged in
