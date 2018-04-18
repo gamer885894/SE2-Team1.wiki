@@ -20,12 +20,11 @@ The item selected is then deleted and values are updated.
 ## Header Toolbar
 ## Under File
 ### New
-
-### Save
-
-### Delete
-
-### Push/Pull
+TODO: Not implemented
+### Save to Cloud
+Saves the current budget to the cloud.
+### Delete Current Budget
+Deletes the current budget from the cloud and local.
 
 # New Category Dialog
 
